@@ -12,6 +12,8 @@ USAGE
 3: enter your monero wallet adress.
 4: let it run and mine
 
+IS IT SAFE?
+Yes SHDMINER is safe. Windows may flag it just because it is a coinminer ! You may have to turn off virus and threat protection
 
 HOW TO
 
